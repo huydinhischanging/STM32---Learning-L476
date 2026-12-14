@@ -1,0 +1,6 @@
+cat > .gitignore << 'EOF'
+Debug/
+Release/
+EWARM/
+*.docx
+~$*
